@@ -1,0 +1,52 @@
+.meal-detail {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+.meal-detail img {
+  width: 100%;
+  max-width: 350px;
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.meal-detail h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #e67e22;
+}
+
+.meal-detail ul {
+  list-style: none;
+  padding: 0;
+}
+
+.meal-detail ul li {
+  background: #f8f8f8;
+  margin-bottom: 6px;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.back-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #e67e22;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  margin-top: 20px;
+  transition: background 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #cf711f;
+}
